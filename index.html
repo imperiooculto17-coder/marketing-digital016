@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Marketing Digital Para Iniciantes</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{height:100%;font-family:-apple-system,Arial,sans-serif;color:#fff}
+body{background:url("https://images.unsplash.com/photo-1556761175-4b46a572b786?auto=format&fit=crop&w=1600&q=80") center/cover fixed}
+body::before{content:'';position:fixed;inset:0;background:rgba(0,0,0,.7)}
+.wrap{position:relative;z-index:1;max-width:500px;margin:0 auto;padding:8px 8px 12px}
+
+.badge{background:#ff0000;display:inline-block;padding:6px 12px;border-radius:4px;font-size:13px;font-weight:700;margin-bottom:6px}
+h1{font-size:28px;margin:4px 0 2px;font-weight:800}
+p{font-size:14px;margin:0 0 6px;opacity:.95}
+
+.countdown{background:#ff0000;padding:8px;margin:6px 0;border-radius:4px;font-size:15px;font-weight:700;text-align:center}
+.price{font-size:42px;color:#00ff00;margin:6px 0 3px;font-weight:800}
+.guarantee{font-size:12px;margin-bottom:8px}
+.guarantee span{margin-right:6px}
+
+button{width:100%;padding:13px;background:#00ff00;color:#000;border:0;border-radius:8px;font-size:16px;font-weight:800;margin-bottom:8px}
+
+.card{background:rgba(20,20,20,.85);border-radius:12px;padding:10px;margin:6px 0;backdrop-filter:blur(6px)}
+.card h3{font-size:16px;color:#00ff00;text-align:center;margin:0 0 8px;font-weight:700}
+
+.list{list-style:none}
+.list li{font-size:13px;margin:6px 0;padding-left:22px;position:relative}
+.list li:before{content:"✓";position:absolute;left:0;color:#00ff00;font-weight:700;font-size:15px}
+
+.quote{background:rgba(255,255,255,.05);border-left:3px solid #00ff00;padding:6px 8px;margin:5px 0;border-radius:6px;font-size:12px;font-style:italic}
+.faq{margin:6px 0}
+.faq h4{font-size:14px;margin:0 0 2px;font-weight:700}
+.faq p{font-size:12px;opacity:.85;margin:0}
+.faq hr{border:0;border-top:1px solid rgba(255,255,255,.15);margin:6px 0}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="badge">🔥 OFERTA LIMITADA</div>
+<h1>Marketing Digital Para Iniciantes</h1>
+<p>Aprenda do zero e comece a criar renda online com estratégias simples.</p>
+
+<div class="countdown">⏳ Oferta termina em: <span id="t">15:00</span></div>
+
+<div class="price">258 MZN</div>
+<div class="guarantee">
+<span>✓ Acesso imediato</span>
+<span>✓ Suporte no WhatsApp</span>
+<span>✓ Garantia 7 dias</span>
+</div>
+
+<button onclick="p()">🚀 QUERO COMEÇAR AGORA</button>
+
+<div class="card">
+<h3>O que você vai aprender</h3>
+<ul class="list">
+<li>Criar sua primeira página de vendas em 1 hora</li>
+<li>Atrair clientes no WhatsApp e Facebook sem gastar</li>
+<li>Vender qualquer produto físico ou digital</li>
+<li>Usar o celular para trabalhar de qualquer lugar</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>O que dizem os alunos</h3>
+<div class="quote">"Em 3 dias já fiz minha primeira venda de 500 MZN. Simples e direto." - João M.</div>
+<div class="quote">"Nunca pensei que conseguiria vender online. O curso abriu minha mente." - Ana C.</div>
+</div>
+
+<div class="card">
+<h3>Perguntas Rápidas</h3>
+<div class="faq">
+<h4>Preciso saber informática?</h4>
+<p>Não. O curso é do zero, só precisa de celular e internet.</p>
+<hr>
+<h4>Quando recebo o acesso?</h4>
+<p>Na hora. Após o pagamento o link chega no teu WhatsApp.</p>
+<hr>
+<h4>E se eu não gostar?</h4>
+<p>Tens 7 dias de garantia. Pede reembolso e devolvemos 100%.</p>
+</div>
+</div>
+
+</div>
+
+<script>
+let t=localStorage.getItem('t')||900;
+function up(){let m=Math.floor(t/60),s=t%60;document.getElementById("t").textContent=`${m}:${s<10?"0":""}${s}`;t=t>0?t-1:900;localStorage.setItem('t',t)}
+up();setInterval(up,1000);
+function p(){window.open('https://ratixpay.co.mz/checkout.html?produto=NLXBYI6RH','_blank')}
+</script>
+</body>
+</html>
